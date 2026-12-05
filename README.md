@@ -19,7 +19,8 @@ _Unlocking the potential hidden within every tech challenge by writing - one lin
 ## 💻 Latest Activities
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [VinuXD/animon](https://github.com/VinuXD/animon)<br>
+1. ⭐ Starred [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard)<br>
+2. ⭐ Starred [VinuXD/animon](https://github.com/VinuXD/animon)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 🎨 Funfact
