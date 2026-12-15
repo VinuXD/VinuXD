@@ -21,7 +21,6 @@ _Unlocking the potential hidden within every tech challenge by writing - one lin
 <!--RECENT_ACTIVITY:start-->
 1. ⭐ Starred [Akash-Sriram/morphe-google-photos](https://github.com/Akash-Sriram/morphe-google-photos)<br>
 2. ⭐ Starred [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard)<br>
-3. ⭐ Starred [VinuXD/animon](https://github.com/VinuXD/animon)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 🎨 Funfact
